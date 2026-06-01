@@ -146,3 +146,6 @@ cython_debug/
 
 # VS Code
 .vscode/
+
+.opencode/
+agents.md
